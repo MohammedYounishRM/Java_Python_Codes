@@ -9,11 +9,11 @@ class Main {
         int arr[] = new int[len];
 
         for(int i=0; i<len; i++){
-            System.out.print("Enter "+ (i+1) +" array value: ");
+            System.out.print("Enter array["+(i+1)+"] value: ");
             arr[i] = inp.nextInt(); 
         }
 
-        System.out.println("Enter the Target Element to search :");
+        System.out.print("Enter the Target Element to search :");
         int target = inp.nextInt();
         int steps = 0;
         boolean flag = false;
@@ -21,14 +21,14 @@ class Main {
         for(int j=0; j<len; j++){
             steps += 1;
             if(arr[j] == target){
-                System.out.println("The element "+ target + " found at index "+ j + "\nSteps taken :" + steps);
+                System.out.println("The element "+ target + " found at index "+ j + "\nSteps taken: " + steps);
                 flag = true;
                 break;
             }
         }
 
         if(!flag) {
-            System.out.println("Target element is not found!");
+            System.out.println("Target element is not found! \n Steps taken: "+ steps);
         }
         inp.close();
     }
